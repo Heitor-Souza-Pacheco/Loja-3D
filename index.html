@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta name="description" content="Peças em impressão 3D e artesanato para organizar, decorar e presentear. Conheça o trabalho de Chris Pacheco em Belo Horizonte.">
+  <title>Chris Pacheco · 3D & Arte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Chris Pacheco, página inicial">
+        <span class="brand-name">Chris Pacheco</span>
+        <span class="brand-note">3D <i>·</i> & Arte</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#cores">Cores</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="header-quote" id="openQuote" type="button">
+        Orçamento <span class="quote-count" id="cartCount" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> Feito com cuidado, pensado para você</span>
+          <h1>Pequenos detalhes.<br><em>Mais significado</em><br>para o seu dia.</h1>
+          <p>Peças em impressão 3D e artesanato para organizar a casa, decorar seus espaços e transformar boas ideias em presentes especiais.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#catalogo">Explorar catálogo <span aria-hidden="true">↗</span></a>
+            <button class="button button-secondary" type="button" id="heroQuote">Montar orçamento</button>
+          </div>
+          <div class="hero-footnote"><span class="small-dot"></span> Produção cuidadosa em Belo Horizonte, MG</div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img src="./images/bandeja.jpg" alt="Bandeja organizadora artesanal impressa em 3D" fetchpriority="high">
+          </div>
+          <div class="hero-caption"><span>01 / ORGANIZAÇÃO</span><span>Feito para fazer parte</span></div>
+          <span class="hero-stamp" aria-hidden="true">feito<br>com afeto</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section section-pad" id="catalogo">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">Peças & possibilidades</span><h2>Encontre algo <em>especial.</em></h2></div>
+          <p>Uma seleção de peças para a rotina, para presentear e para colecionar.</p>
+        </div>
+        <div class="filter-bar" id="categoryFilters" aria-label="Filtrar produtos por categoria">
+          <button class="filter-chip is-active" data-category="Todos" aria-pressed="true">Todos <span>08</span></button>
+          <button class="filter-chip" data-category="Organização" aria-pressed="false">Organização</button>
+          <button class="filter-chip" data-category="Biscuit" aria-pressed="false">Biscuit</button>
+          <button class="filter-chip" data-category="Futebol" aria-pressed="false">Futebol</button>
+          <button class="filter-chip" data-category="Colecionáveis" aria-pressed="false">Colecionáveis</button>
+          <button class="filter-chip" data-category="Personalizados" aria-pressed="false">Personalizados</button>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="catalog-note">Gostou de uma peça? Adicione ao orçamento e envie sua seleção pelo WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="color-section section-pad" id="cores">
+      <div class="container color-layout">
+        <div class="color-intro"><span class="eyebrow">Uma paleta, muitas ideias</span><h2>Cores que combinam<br>com <em>seu espaço.</em></h2><p>Trabalhamos com diferentes tons para que cada peça tenha a sua personalidade. Quer outra cor? Consulte a disponibilidade sob encomenda.</p></div>
+        <div class="color-showcase">
+          <div class="color-item"><span class="color-swatch" style="--swatch:#FFFFFF"></span><span>Branco</span></div>
+          <div class="color-item"><span class="color-swatch" style="--swatch:#2B2B2B"></span><span>Preto</span></div>
+          <div class="color-item"><span class="color-swatch" style="--swatch:#E6D5C3"></span><span>Areia</span></div>
+          <div class="color-item"><span class="color-swatch" style="--swatch:#EED4D4"></span><span>Rosa claro</span></div>
+          <div class="color-item"><span class="color-swatch" style="--swatch:#B87B5E"></span><span>Terracota</span></div>
+          <div class="color-item"><span class="color-swatch" style="--swatch:#C9A227"></span><span>Dourado</span></div>
+          <div class="color-item"><span class="color-swatch" style="--swatch:#1D54B5"></span><span>Azul</span></div>
+          <div class="color-item"><span class="color-swatch" style="--swatch:#16A34A"></span><span>Verde</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section section-pad" id="como-funciona">
+      <div class="container">
+        <div class="section-heading process-heading"><div><span class="eyebrow">Do primeiro contato à sua casa</span><h2>Simples assim, <em>com carinho.</em></h2></div><p>Cada pedido é conversado com atenção para chegar do jeitinho que você imaginou.</p></div>
+        <div class="process-grid">
+          <article class="process-step"><span class="step-number">01</span><h3>Escolha suas peças</h3><p>Explore o catálogo, escolha as cores ou variações e adicione tudo ao orçamento.</p></article>
+          <article class="process-step"><span class="step-number">02</span><h3>Converse com a gente</h3><p>Envie sua seleção pelo WhatsApp para confirmar detalhes, disponibilidade e prazo.</p></article>
+          <article class="process-step"><span class="step-number">03</span><h3>Feito para você</h3><p>Com tudo combinado, preparamos seu pedido com cuidado em cada detalhe.</p></article>
+        </div>
+        <p class="process-disclaimer">Os valores exibidos são referências do catálogo. Frete, prazo e personalizações são confirmados no atendimento.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div class="container contact-inner">
+        <div><span class="eyebrow">Vamos criar algo?</span><h2>Uma ideia sua pode<br>virar uma peça <em>única.</em></h2></div>
+        <div class="contact-copy"><p>Tem uma dúvida, quer personalizar um produto ou conversar sobre outra ideia? Vai ser um prazer atender você.</p><a class="button button-light" href="https://wa.me/5531975123387" target="_blank" rel="noopener noreferrer">Falar pelo WhatsApp <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="#inicio"><span class="brand-name">Chris Pacheco</span><span class="brand-note">3D <i>·</i> & Arte</span></a>
+      <p>Peças feitas para organizar, decorar<br>e guardar boas histórias.</p>
+      <div class="footer-links"><a href="https://www.instagram.com/chrispacheco_chacomarte" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://wa.me/5531975123387" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> Chris Pacheco · 3D & Arte</span><span>Feito com cuidado em Belo Horizonte — MG</span></div>
+  </footer>
+
+  <button class="mobile-quote" id="mobileQuote" type="button" aria-label="Abrir orçamento">Orçamento <span id="mobileCartCount">0</span></button>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="quote-drawer" id="quoteDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow">Sua seleção</span><h2 id="drawerTitle">Meu orçamento</h2></div><button class="icon-button" id="closeQuote" type="button" aria-label="Fechar orçamento">×</button></div>
+    <div class="drawer-items" id="drawerItems"></div>
+    <div class="drawer-empty" id="drawerEmpty"><span class="empty-mark">✳</span><h3>Seu orçamento começa aqui.</h3><p>Adicione as peças que você gostou e sua seleção aparecerá neste espaço.</p><button class="text-link" id="backToCatalog" type="button">Voltar ao catálogo ↗</button></div>
+    <div class="drawer-footer" id="drawerFooter" hidden>
+      <div class="subtotal-row"><span>Subtotal estimado</span><strong id="cartSubtotal">R$ 0,00</strong></div>
+      <p>Frete e prazo são combinados diretamente pelo WhatsApp.</p>
+      <button class="button button-primary send-quote" id="sendQuote" type="button">Enviar orçamento pelo WhatsApp <span aria-hidden="true">↗</span></button>
+      <button class="clear-cart" id="clearCart" type="button">Limpar seleção</button>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
